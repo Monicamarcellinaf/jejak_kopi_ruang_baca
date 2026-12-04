@@ -26,7 +26,7 @@ class AboutScreen extends StatelessWidget {
               'Aplikasi pencatat kunjungan kedai kopi dan ruang baca lengkap dengan peta lokasi dan lencana eksplorasi.',
             ),
             const SizedBox(height: 16),
-            Text('Akun aktif: ${appState.currentUserEmail ?? "-"}'),
+            Text('Copyright by Monica_24552011249'),
             const Spacer(),
             SizedBox(
               width: double.infinity,
