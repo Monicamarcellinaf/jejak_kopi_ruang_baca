@@ -21,7 +21,7 @@ class JejakKopiApp extends StatelessWidget {
       title: 'Jejak Kopi & Ruang Baca',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF5D4037)),
+        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFFF8BBD0)),
         useMaterial3: true,
       ),
       home: const SplashScreen(),
