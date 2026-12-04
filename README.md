@@ -4,6 +4,19 @@ Aplikasi mobile & web berbasis **Flutter** untuk mencatat kunjungan ke kedai kop
 
 ---
 
+## 🔍 Detail Aplikasi
+
+**Jejak Kopi & Ruang Baca** adalah aplikasi pencatat perjalanan dan eksplorasi tempat nongkrong yang tenang, estetik, dan produktif—khususnya kedai kopi, ruang baca, serta kafe di area Bandung. Aplikasi ini dirancang untuk membantu pengguna mendokumentasikan setiap tempat yang pernah dikunjungi sekaligus mengubah pengalaman jalan-jalan atau belajar/bekerja di luar rumah menjadi catatan progres yang terstruktur dan menyenangkan.
+
+Melalui aplikasi ini, pengguna tidak hanya melihat daftar tempat secara statis, tetapi juga dapat menelusuri posisi geografis tiap spot melalui peta interaktif, menandai kunjungan (*check-in*) saat sudah menyambangi lokasi tersebut, serta membuka berbagai lencana pencapaian sesuai jejak kunjungan yang berhasil dikumpulkan. Setiap perubahan status kunjungan dan perolehan lencana dikelola secara terpusat dan reaktif sehingga tampilan daftar spot, peta, maupun halaman lencana selalu selaras.
+
+- **Tujuan & Pengalaman Pengguna:** Memberikan ruang catatan digital yang praktis bagi pencinta kopi, pembaca, maupun pelajar/pekerja yang suka berpindah spot, dengan alur yang runtut mulai dari pembukaan aplikasi, masuk/daftar akun, eksplorasi tempat, hingga manajemen akun.
+- **Alur Penggunaan:** Dimulai dari **Splash Screen**, dilanjutkan ke **Login** atau **Register**, lalu masuk ke menu utama yang mencakup **Eksplor Spot**, **Peta Interaktif**, **Lencana**, dan **About Aplikasi** (lengkap dengan informasi akun aktif, *copyright*, dan tombol *Logout*).
+- **Mekanisme Kunjungan & Lencana:** Setiap lokasi memiliki informasi kategori, area, koordinat, dan lencana khusus; menandai kunjungan akan langsung memperbarui progres eksplorasi dan membuka lencana terkait.
+- **Integrasi Peta & Manajemen State:** Memanfaatkan `flutter_map` dan `latlong2` untuk visualisasi titik koordinat pada peta OpenStreetMap serta `provider` untuk menjaga konsistensi status aplikasi selama sesi berlangsung.
+
+---
+
 ## ℹ️ About Aplikasi
 
 **Jejak Kopi & Ruang Baca** adalah aplikasi berbasis Flutter yang dirancang untuk membantu pengguna mencatat kunjungan ke berbagai kedai kopi dan ruang baca, melihat titik lokasi pada peta interaktif berbasis OpenStreetMap, serta membuka lencana (*badge*) sesuai riwayat kunjungan.
@@ -21,7 +34,6 @@ Aplikasi mobile & web berbasis **Flutter** untuk mencatat kunjungan ke kedai kop
 - **Eksplor Spot**: Daftar lokasi kedai kopi dan ruang baca lengkap dengan kategori, area, deskripsi, tombol lihat di peta, dan penanda kunjungan (*check-in*).
 - **Peta Interaktif (OpenStreetMap)**: Menampilkan titik koordinat seluruh spot, detail kartu lokasi aktif, serta tombol menandai kunjungan langsung dari peta.
 - **Sistem Lencana (Badges)**: Menghitung dan membuka lencana pencapaian secara otomatis berdasarkan lokasi yang sudah dikunjungi.
-- **Tentang & Manajemen Akun**: Menampilkan informasi aplikasi, email pengguna yang sedang aktif, dan fitur *Logout*.
 - **Tentang & Manajemen Akun**: Menampilkan informasi aplikasi, email pengguna yang sedang aktif, *copyright*, dan fitur *Logout*.
 
 ---
@@ -38,9 +50,32 @@ Aplikasi mobile & web berbasis **Flutter** untuk mencatat kunjungan ke kedai kop
 
 ## 📸 Tangkapan Layar Aplikasi
 
-Ganti `nama_file.png` di bawah dengan nama file asli di dalam folder `Screenshots`:
+### 1. Splash Screen
+![Splash Screen](Screenshots/splash%20screen.png)
 
-![Tampilan Aplikasi](Screenshots/splash screen.png)
+### 2. Halaman Login
+![Halaman Login](Screenshots/Login.png)
+
+### 3. Halaman Register
+![Halaman Register](Screenshots/Register.png)
+
+### 4. Halaman Eksplor Spot
+![Halaman Eksplor Spot](Screenshots/Eksplor.png)
+
+### 5. Detail / Progres Eksplor Spot
+![Detail Progres Eksplor Spot](Screenshots/Eksplor%202.png)
+
+### 6. Halaman Peta Interaktif
+![Halaman Peta Interaktif](Screenshots/Peta.png)
+
+### 7. Detail Lokasi di Peta (Kopi Sudut Braga)
+![Detail Lokasi Kopi Sudut Braga di Peta](Screenshots/Peta%20Kopi%20sudut%20Braga.png)
+
+### 8. Halaman Lencana
+![Halaman Lencana](Screenshots/lencana.png)
+
+### 9. Halaman About Aplikasi
+![Halaman About Aplikasi](Screenshots/About.png)
 
 ---
 
@@ -75,5 +110,4 @@ jejak_kopi_ruang_baca/
         ├── explore_screen.dart       # Halaman daftar & checklist spot
         ├── map_screen.dart           # Halaman peta interaktif lokasi spot
         ├── badge_screen.dart         # Halaman daftar lencana pencapaian
-        └── about_screen.dart         # Halaman info aplikasi & logout
-
+        └── about_screen.dart         # Halaman info aplikasi, copyright & logout
