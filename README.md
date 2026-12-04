@@ -4,8 +4,6 @@ Aplikasi mobile & web berbasis **Flutter** untuk mencatat kunjungan ke kedai kop
 
 ---
 
-<<<<<<< HEAD
-=======
 ## ℹ️ About Aplikasi
 
 **Jejak Kopi & Ruang Baca** adalah aplikasi berbasis Flutter yang dirancang untuk membantu pengguna mencatat kunjungan ke berbagai kedai kopi dan ruang baca, melihat titik lokasi pada peta interaktif berbasis OpenStreetMap, serta membuka lencana (*badge*) sesuai riwayat kunjungan.
@@ -16,7 +14,6 @@ Aplikasi mobile & web berbasis **Flutter** untuk mencatat kunjungan ke kedai kop
 
 ---
 
->>>>>>> ade2d25a54746bd25f068852d5c5b22e8d933312
 ## ✨ Fitur Utama
 
 - **Splash Screen**: Halaman pembuka otomatis sebelum masuk ke halaman autentikasi.
@@ -24,11 +21,8 @@ Aplikasi mobile & web berbasis **Flutter** untuk mencatat kunjungan ke kedai kop
 - **Eksplor Spot**: Daftar lokasi kedai kopi dan ruang baca lengkap dengan kategori, area, deskripsi, tombol lihat di peta, dan penanda kunjungan (*check-in*).
 - **Peta Interaktif (OpenStreetMap)**: Menampilkan titik koordinat seluruh spot, detail kartu lokasi aktif, serta tombol menandai kunjungan langsung dari peta.
 - **Sistem Lencana (Badges)**: Menghitung dan membuka lencana pencapaian secara otomatis berdasarkan lokasi yang sudah dikunjungi.
-<<<<<<< HEAD
 - **Tentang & Manajemen Akun**: Menampilkan informasi aplikasi, email pengguna yang sedang aktif, dan fitur *Logout*.
-=======
 - **Tentang & Manajemen Akun**: Menampilkan informasi aplikasi, email pengguna yang sedang aktif, *copyright*, dan fitur *Logout*.
->>>>>>> ade2d25a54746bd25f068852d5c5b22e8d933312
 
 ---
 
@@ -42,8 +36,6 @@ Aplikasi mobile & web berbasis **Flutter** untuk mencatat kunjungan ke kedai kop
 
 ---
 
-<<<<<<< HEAD
-=======
 ## 📸 Tangkapan Layar Aplikasi
 
 Ganti `nama_file.png` di bawah dengan nama file asli di dalam folder `Screenshots`:
@@ -52,7 +44,6 @@ Ganti `nama_file.png` di bawah dengan nama file asli di dalam folder `Screenshot
 
 ---
 
->>>>>>> ade2d25a54746bd25f068852d5c5b22e8d933312
 ## 📦 Library yang Digunakan
 
 - [`flutter`](https://flutter.dev/) — Framework utama pengembangan aplikasi lintas platform.
@@ -68,10 +59,7 @@ Ganti `nama_file.png` di bawah dengan nama file asli di dalam folder `Screenshot
 jejak_kopi_ruang_baca/
 ├── pubspec.yaml
 ├── README.md
-<<<<<<< HEAD
-=======
 ├── Screenshots/
->>>>>>> ade2d25a54746bd25f068852d5c5b22e8d933312
 └── lib/
     ├── main.dart                     # Entry point & konfigurasi tema aplikasi
     ├── data/
@@ -87,20 +75,5 @@ jejak_kopi_ruang_baca/
         ├── explore_screen.dart       # Halaman daftar & checklist spot
         ├── map_screen.dart           # Halaman peta interaktif lokasi spot
         ├── badge_screen.dart         # Halaman daftar lencana pencapaian
-<<<<<<< HEAD
         └── about_screen.dart         # Halaman info aplikasi & logout
 
-## ℹ️ About Aplikasi
-
-**Jejak Kopi & Ruang Baca** adalah aplikasi berbasis Flutter yang dirancang untuk membantu pengguna mencatat kunjungan ke berbagai kedai kopi dan ruang baca, melihat titik lokasi pada peta interaktif berbasis OpenStreetMap, serta membuka lencana (*badge*) sesuai riwayat kunjungan.
-
-- **Nama Aplikasi:** Jejak Kopi & Ruang Baca
-- **Fitur Utama:** Autentikasi pengguna, eksplorasi spot, peta interaktif, sistem lencana, dan informasi akun/logout
-- **Copyright:** Copyright by Monica_24552011249
-
-![Tangkapan Layar Aplikasi]
-
-(https://contoh.com/gambar-aplikasi.png)
-=======
-        └── about_screen.dart         # Halaman info aplikasi, copyright & logout
->>>>>>> ade2d25a54746bd25f068852d5c5b22e8d933312
