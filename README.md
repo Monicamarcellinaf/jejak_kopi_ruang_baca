@@ -56,6 +56,7 @@ jejak_kopi_ruang_baca/
         ├── map_screen.dart           # Halaman peta interaktif lokasi spot
         ├── badge_screen.dart         # Halaman daftar lencana pencapaian
         └── about_screen.dart         # Halaman info aplikasi & logout
+---
 
 ## ℹ️ About Aplikasi
 
